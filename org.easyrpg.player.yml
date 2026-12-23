@@ -1,6 +1,6 @@
 app-id: org.easyrpg.player
 runtime: org.freedesktop.Platform
-runtime-version: '24.08'
+runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 command: easyrpg-player
 rename-desktop-file: easyrpg-player.desktop
@@ -114,8 +114,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/EasyRPG/liblcf.git
-        tag: 0.8.1
-        commit: 92c4450a1bc1acb58bd02bbb99b57e5036919cdf
+        tag: 0.8.2
+        commit: 2df84eb9dc9ce239dc0627763f7e4c92e9a2aabb
         x-checker-data:
           is-main-source: true
           type: git
@@ -131,8 +131,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/EasyRPG/Player.git
-        tag: 0.8.1.1
-        commit: 78328fa29f465315291e161130e6682f69410370
+        tag: 0.8.2
+        commit: 49822362ff4fa3c9cae17d52625fdd8096e83498
         x-checker-data:
           is-main-source: true
           type: git
@@ -149,7 +149,7 @@ modules:
       - type: git
         disable-submodules: true
         url: https://github.com/EasyRPG/packaging.git
-        commit: a20be36b008e0e2a6b84d049663cc97a64461166
+        commit: efae04bdfe4f2f2df097d343680ea22281d08b2d
   - name: launcher
     buildsystem: simple
     subdir: Flatpak
@@ -157,6 +157,6 @@ modules:
       - type: git
         disable-submodules: true
         url: https://github.com/EasyRPG/packaging.git
-        commit: a20be36b008e0e2a6b84d049663cc97a64461166
+        commit: efae04bdfe4f2f2df097d343680ea22281d08b2d
     build-commands:
       - install -Dm755 flatpak-launcher.sh /app/bin/launcher
